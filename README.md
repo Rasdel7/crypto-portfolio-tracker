@@ -4,7 +4,7 @@ Track real-time crypto prices, manage your
 portfolio and analyze P&L — powered by CoinGecko.
 
 ## Live Demo
-[Click here]()
+[Click here](https://crypto-portfolio-tracker-7wwvmygqwcyesnslwtgfwv.streamlit.app)
 
 ## Features
 - Live prices from CoinGecko API (50 coins)
